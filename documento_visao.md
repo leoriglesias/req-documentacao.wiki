@@ -1,36 +1,34 @@
 # Documento de Visão  
   
 ## 1. Objetivo  
-_O propósito deste documento é coletar, analisar e definir as necessidades de alto-nível e características do sistema, focando nas potencialidades requeridas pelos afetados e usuários-alvo, e como estes requisitos foram abordados no sistema.
-A visão do sistema documenta o ambiente geral de processos desenvolvidos para o sistema, fornecendo a todos os envolvidos uma descrição compreensível deste e suas macro-funcionalidades.
-O Documento de Visão documenta as necessidades e funcionalidades do sistema_
+_O propósito deste documento é coletar, analisar e definir as necessidades e
+características do sistema de estacionamento, focando nas potencialidades requeridas pelos
+desenvolvedores e usuários-alvo, e como estes requisitos foram abordados no sistema._
 
 ## 2. Descrição do Problema  
 <sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
 ```
- O problema de **DESCREVER O PROBLEMA**  
- Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
- e seu impacto é **QUAL É O IMPACTO DO PROBLEMA?**  
- e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**  
+ O problema de ter um controle manual de um estacionamento  
+ Afeta tanto o proprietário/atendente do estacionamento quanto seus clientes  
+ e seu impacto é principalmente financeiro, pois muitos clientes deixam de usar o estacionamento porque não há um controle
+sobre o fluxo de veículos, não há emissão de nota, etc  
+ e uma solução de sucesso seria a implantação de um sistema, assim o proprietário teria controle sobre fluxo de caixa, fluxo de veículos, segurança, maior precisão para cobrança, etc. 
 ```
 
 ## 3. Definição das Partes Interessadas  
 
 ### Cliente  
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
+ 1. **Nome**: _Alfredo_  
+   - **Descrição**: _Proprietário e atendente do estacionamento easypark_  
    - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._   
 
- 2. **Nome**:  
-   - **Descrição**:  
-   - **Responsabilidades**: 
-
+ 
 ### Time de Desenvolvimento
 
  1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
+   - **Descrição**: _Time recém formado, contratado para desenvolver o software do estacionamento_  
    - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
 
 
@@ -38,11 +36,11 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 <sub> _Fornece uma declaração de alto nível resumindo a posição que o produto pretende atingir no mercado. Utilize o modelo abaixo:_ </sub>
 
 ```
- Para **CONSUMIDOR FINAL**  
+ Para **Alfredo**  
  Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**  
- O **NOME DO PRODUTO**  
- É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**  
+ O **safepark management 1.0**  
+ É UM **Software de gerenciamento de estacionamento**  
+ Que **foi desenvolvido especificamente para esse estacionamento, ou seja, não é uma solução pronta**  
  Ao contrário **CONCORRENTES NO MERCADO**  
  Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
 ```

@@ -92,8 +92,8 @@ emissão de nota.
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
 ## 7. Restrições  
-<sub>- O sistema não deve permitir a visualização de dados cadastrais pessoais do cliente.<\sub>
-<sub>- O sistema rodará somente em windows e android<\sub>
-<sub>- Somente o atendente terá permissão para criação de novos cadastros mediante a senha de controle<\sub>
-<sub>- Somente o dono do estabelecimento terá autonomia para alterar os valores das tabelas de preço mediante senha de controle e também ver registros de movimentação de carros. <\sub>
+- O sistema não deve permitir a visualização de dados cadastrais pessoais do cliente.
+- O sistema rodará somente em windows e android.
+- Somente o atendente terá permissão para criação de novos cadastros mediante a senha de controle.
+- Somente o dono do estabelecimento terá autonomia para alterar os valores das tabelas de preço mediante senha de controle e também ver registros de movimentação de carros. 
  

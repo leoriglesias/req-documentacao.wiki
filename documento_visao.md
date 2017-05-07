@@ -41,8 +41,7 @@ sobre o fluxo de veículos, não há emissão de nota, etc
  O **safepark management 1.0**  
  É UM **Software de gerenciamento de estacionamento**  
  Que **foi desenvolvido especificamente para esse estacionamento, ou seja, não é uma solução pronta**  
- Ao contrário **CONCORRENTES NO MERCADO**  
- Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
+ Ao contrário do "safepark.com.br" que oferece apenas informações sobre preços e de localização dos estabelecimentos da rede nosso produto oferece um serviço diferenciado pois é possível fazer cadastro e reservar a vaga online, garantindo que nosso cliente fique próximo ao seu destino.
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
@@ -73,6 +72,3 @@ Exemplos de Restrições:
 **Tecnológicas** - O aplicativo poderá ser executado nos navegadores Internet Explorer versão 4.0 e Mozilla Firefox;  
 **Operacionais** - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)_
  
-
-
-

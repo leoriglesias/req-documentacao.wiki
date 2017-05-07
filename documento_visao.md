@@ -9,8 +9,8 @@ desenvolvedores e usuários-alvo, e como estes requisitos foram abordados no sis
 <sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
 ```
- 	O problema de ter um controle manual de estacionamento é a dificuldade em manter o registro do fluxo de veículos e também de caixa, assim o sistema manual afeta de forma financeira o estabelecimento, pois acarreta na perda de clientes pela demora no atendimento, não emissão de notas, falta de registro de veículos.
-	A melhor solução seria a implantação de um sistema de gerenciamento específico para o estabelecimento, assim o proprietário poderia manter um registro dos clientes fixos, fluxo de veículos, fluxo de caixa, maior precisão na hora da cobrança e emissão de nota.
+ 	_O problema de ter um controle manual de estacionamento é a dificuldade em manter o registro do fluxo de veículos e também de caixa, assim o sistema manual afeta de forma financeira o estabelecimento, pois acarreta na perda de clientes pela demora no atendimento, não emissão de notas, falta de registro de veículos.
+	_A melhor solução seria a implantação de um sistema de gerenciamento específico para o estabelecimento, assim o proprietário poderia manter um registro dos clientes fixos, fluxo de veículos, fluxo de caixa, maior precisão na hora da cobrança e emissão de nota.
 ```
 
 ## 3. Definição das Partes Interessadas  

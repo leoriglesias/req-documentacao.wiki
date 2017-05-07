@@ -92,9 +92,8 @@ emissão de nota.
 _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ 
 
 ## 7. Restrições  
-_Relacionar os fatores que afetam a perfeita implementação das características propostas para o sistema, descrevendo premissas assumidas; restrições à modelagem, implantação e operacionalização do sistema; e dependências que estes fatores geram em relação ao desenvolvimento do aplicativo, explicitando os riscos e impactos envolvidos.   
-Exemplos de Restrições:  
-**Funcionais/Negócio** - Relacionar as restrições funcionais do sistema. (Ex.: “O sistema não deve permitir a visualização dos dados cadastrais do cliente, caso a declaração esteja cancelada, ou o usuário não pertença à unidade de arquivamento dos fornecedores.”)  
-**Tecnológicas** - O aplicativo poderá ser executado nos navegadores Internet Explorer versão 4.0 e Mozilla Firefox;  
-**Operacionais** - Relacionar as restrições operacionais do sistema; mapeamento de Perfil por Funcionalidade. (Ex.: “As bases de assunto e as tabelas de domínio devem estar devidamente criadas no ambiente XPTO para permitir a correta execução do sistema; a funcionalidade XPTO02 só é permitida para o perfil X.”)_
+<sub>- O sistema não deve permitir a visualização de dados cadastrais pessoais do cliente.<\sub>
+<sub>- O sistema rodará somente em windows e android<\sub>
+<sub>- Somente o atendente terá permissão para criação de novos cadastros mediante a senha de controle<\sub>
+<sub>- Somente o dono do estabelecimento terá autonomia para alterar os valores das tabelas de preço mediante senha de controle e também ver registros de movimentação de carros. <\sub>
  

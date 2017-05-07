@@ -22,14 +22,14 @@ emissão de nota.
 
  1. Nome: Alfredo  
    - Descrição: Proprietário e atendente do estacionamento EasyPark.  
-   - Responsabilidades: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._   
+   - Responsabilidades: _Anotar no ticket de entrada informações dos clientes e carros e entregar o mesmo aos clientes, fazer o cálculo de tempo de permanência dos veículos no estacionamento para a cobrança da tarifa, etc._   
 
  
 ### Time de Desenvolvimento
 
  1. Nome: G3 Soluções em Software  
    - Descrição: Time recém formado, contratado para desenvolver o software do estacionamento EasyPark.  
-   - Responsabilidades: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
+   - Responsabilidades: _O time não tem divisões específicas de tarefas. Todo mundo trabalha em tudo, assim a divisão de tarefas é cíclica. Desta forma todos ficam a par do andamento do projeto._   
 
 
 ## 4. Descrição do Produto  

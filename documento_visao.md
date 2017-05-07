@@ -83,7 +83,7 @@ emissão de nota.
     2. Categoria de veículos 4.2
       	Definir os tipos de veículos e a categoria de entrada de cada um.
        - Atores Envolvidos: 
-    3.Cadastro de veículos 4.2 
+    3. Cadastro de veículos 4.2 
       Cadastrar veículos a partir da placa e tendo categoria, modelo e cor 
        - Atores Envolvidos:
 

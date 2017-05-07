@@ -38,9 +38,9 @@ emissão de nota.
 ```
  Para **Alfredo**  
  Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**  
- O **Garag3m** é um **Software de gerenciamento de estacionamento**
- Que **foi desenvolvido especificamente para esse estacionamento, ou seja, não é uma solução pronta**  
- Ao contrário do "safepark.com.br" que oferece apenas informações sobre preços e de localização dos estabelecimentos da rede nosso produto oferece um serviço diferenciado pois é possível fazer cadastro e reservar a vaga online, garantindo que nosso cliente fique próximo ao seu destino.
+ O "Garag3m" é um software de gerenciamento de estacionamento que foi desenvolvido especificamente para esse 
+ estabelecimento. Sendo assim uma solução que se adéqua as necessidades impostas pelo cliente e não é uma solução pronta em que o cliente deve se adequar ao sistema.  
+ Ao contrário do "safepark.com.br" que oferece apenas informações sobre preços e de localização dos estabelecimentos da rede, nosso produto oferece um serviço diferenciado pois nele é possível fazer cadastro e reservar a vaga online, garantindo que nosso cliente fique próximo ao seu destino.
 ```
 
 ## 5. Necessidades e Funcionalidades do Produto  
@@ -54,7 +54,7 @@ emissão de nota.
        - Atores Envolvidos:  Atendente
 
 ### 2. Descrição da necessidade do usuário 2   
- - **Benefício**: Critico/Importante/Interessante  
+ - **Benefício**: Interessante  
  - **Funcionalidades**:  
     1. Reservar vaga 2.1  
        - Atores Envolvidos: Cliente  
@@ -62,30 +62,30 @@ emissão de nota.
        - Atores Envolvidos:  Atendente e cliente
 
 ### 3. Descrição da necessidade do usuário 3   
- - **Benefício**: Critico/Importante/Interessante  
+ - **Benefício**: Critico  
  - **Funcionalidades**:  
     1. Listagem dos veículos 3.1 
        todos os veículos com registro de entrada ficaram listados para consulta
-       - Atores Envolvidos:  
+       - Atores Envolvidos: Atendente
     2. listagem com histórico 3.2
       histórico de todos os veículos que entraram e saíram do estacionamento.
-       - Atores Envolvidos: 
+       - Atores Envolvidos: Atendente
     3. Relatório de fechamento de caixa 3.2 
       Apresenta	receita do dia dividida pela categoria dos veículos com quantidade em cada categoria. 
-       - Atores Envolvidos: 
+       - Atores Envolvidos: Atendente 
 
 ### 4. Descrição da necessidade do usuário 4 
- - **Benefício**: Critico/Importante/Interessante  
+ - **Benefício**: Importante
  - **Funcionalidades**:  
     1. Preço por tipo de veículo 4.1 
        Ter opção de configuração de preços para o usuário determinar quais os tipos de entradas de veículos, assim para cada categoria poder definir uma tabela de preços.
-       - Atores Envolvidos:  
+       - Atores Envolvidos: Proprietário  
     2. Categoria de veículos 4.2
       	Definir os tipos de veículos e a categoria de entrada de cada um.
-       - Atores Envolvidos: 
+       - Atores Envolvidos: Proprietário
     3. Cadastro de veículos 4.2 
       Cadastrar veículos a partir da placa e tendo categoria, modelo e cor 
-       - Atores Envolvidos:
+       - Atores Envolvidos: Atendente
 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  

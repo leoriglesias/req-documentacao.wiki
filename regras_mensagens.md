@@ -13,6 +13,18 @@ A descrição da regra ...
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
+### Cliente salvo com sucesso:  
+Mensagem a ser apresentada ao atendente de Confirmação de cadastro. 
+### Veiculo incluído:  
+Mensagem a ser apresentada ao usuário de Confirmação de cadastro de veiculo. 
+### Vaga *** reservada:  
+Mensagem apresentada ao usuário Notificando de qual a vaga foi reservada.
+### Cadastro invalido:  
+Mensagem a ser apresentada ao atendente caso de Erro de cadastro. 
+### Alterar/editar cadastro ***:  
+Mensagem a ser apresentada ao atendente de Alerta caso usuário já cadastrado.
+### Veiculo invalido:  
+Mensagem a ser apresentada ao atendente de Erro, caso o tipo do veiculo esteja incorreto e os campos de cadastro diferentes.
 ### MSG001:  
 Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**]  
 ### MSG002:  

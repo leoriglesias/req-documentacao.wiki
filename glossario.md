@@ -8,20 +8,24 @@
 <sub> Cliente </sub>    
 <sub> Vaga </sub>  
 <sub> Veiculo </sub>
-<sub> _Este documento apresenta apenas um grupo de conceitos gerais._ </sub>  
+<sub> ticket </sub>
+<sub> Este documento apresenta apenas um grupo de conceitos gerais. </sub>  
 
 
-### Atendente 1  
-Encarregado de inserir dados no sistema. 
+### 1 Atendente   
+Funcionário encarregado de inserir os dados cadastrais corretos no sistema, além de manter o controle de entrada e saída de veículos. 
 
-### Cliente 2  
-Pessoa responsável por gerar lucro. 
+### 2 Cliente   
+Pessoa que se utiliza do serviço fornecido mediante a pagamento. 
 
-### Vaga 3  
-Espaço destinado ao cliente. 
+### 3 Vaga 
+Espaço destinado ao veículo do cliente. 
 
-### Veiculo 4  
-Automóvel para o qual o cliente solicita a vaga.  
+### 4 Veículo  
+Qualquer meio de transporte para o qual o cliente solicita a vaga.
 
-### Conceito 2  
+### 5 Ticket  
+Bilhete que autoriza e controla a utilização do serviço
+
+### Conceito 
 Breve definição do conceito e lista de sinônimos. Se disponível, acrescente referências.

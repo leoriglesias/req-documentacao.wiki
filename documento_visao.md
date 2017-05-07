@@ -6,9 +6,7 @@ características do sistema de estacionamento, focando nas potencialidades reque
 desenvolvedores e usuários-alvo, e como estes requisitos foram abordados no sistema._
 
 ## 2. Descrição do Problema  
-<sub>_Fornece uma declaração resumida do problema a ser resolvido por este projeto._</sub>  
 
-```
    O problema de ter um controle manual de estacionamento é a dificuldade
 em manter o registro do fluxo de veículos e também de caixa, assim o sistema manual
 afeta de forma financeira o estabelecimento, pois acarreta na perda de clientes pela
@@ -17,8 +15,6 @@ demora no atendimento, não emissão de notas, falta de registro de veículos.
 para o estabelecimento, assim o proprietário poderia manter um registro dos clientes
 fixos, fluxo de veículos, fluxo de caixa, maior precisão na hora da cobrança e 
 emissão de nota.
-
-```
 
 ## 3. Definição das Partes Interessadas  
 
@@ -31,7 +27,7 @@ emissão de nota.
  
 ### Time de Desenvolvimento
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
+ 1. **Nome**: _G3 Soluções em Software_  
    - **Descrição**: _Time recém formado, contratado para desenvolver o software do estacionamento_  
    - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
 

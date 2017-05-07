@@ -4,7 +4,9 @@
 <sub> _Todos botões de acesso para as funções do sistema devem estar presentes na tela principal, facilitando a vida do atendente, pois agiliza todo o processo._ </sub>  
 
 ## Confiabilidade
-<sub> _Erros de entrada do usuário devem ser tratados imediatamente, reportando que dados inválidos foram inseridos. Erros críticos informados ao responsável pela manutenção do sistema. Essas possíveis falhas podem ser evitadas com os testes feitos, garantindo assim uma confiabilidade alta_ </sub>  
+<sub> _Erros de entrada do usuário devem ser tratados imediatamente, reportando que dados inválidos foram inseridos. Erros críticos informados ao responsável pela manutenção do sistema. Essas possíveis falhas podem ser evitadas com os testes feitos, garantindo assim uma confiabilidade alta
+Manter registro de todas as operações realizadas, principalmente as relacionadas com configurações de preços e	até mesmo 
+as alterações de data e hora. Controle por senha de operações sensíveis_ </sub>  
 
 ## Performance  
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
@@ -13,7 +15,7 @@
 <sub> _O sistema será desenvolvido em php. Assim será possível usá-lo a partir de qualquer navegador._ </sub>  
 
 ## Interfaces com Usuário
-<sub> _Defina aqui os requisitos referentes a interface com o usuário. Considere as demandas do cliente quanto ao padrão visual a ser adotado através da definição de estilo, cores, grau de interação, etc._ </sub>  
+<sub> _Moderno:	feito para pcs, tablets e celulares, com interface visual rica, limpa e padrão.	 Qualquer usuário possa se	 adaptar em instantes. Possuir extrema “mobilidade” para ser usado numa combinação de smartphones com mini impressoras portáteis._ </sub>  
 
 ## Padrão de Navegação e Leiaute
 <sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  

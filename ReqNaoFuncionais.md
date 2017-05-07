@@ -12,7 +12,7 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
 ## Suportabilidade
-<sub> _O sistema será desenvolvido em php. Assim será possível usá-lo a partir de qualquer navegador._ </sub>  
+<sub> _O sistema será desenvolvido em php. Assim será possível usá-lo a partir de qualquer navegador, não importando o sistema operacional._ </sub>  
 
 ## Interfaces com Usuário
 <sub> _Moderno:	feito para pcs, tablets e celulares, com interface visual rica, limpa e padrão.	 Qualquer usuário possa se	 adaptar em instantes. Possuir extrema “mobilidade” para ser usado numa combinação de smartphones com mini impressoras portáteis._ </sub>  
@@ -32,7 +32,7 @@ Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._
 Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
 
 ## Interfaces de Hardware
-<sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
+<sub> _O sistema deve fazer uso de impressoras, para emissão de comprovantes_ </sub>  
 
 ## Interfaces de Comunicação
 <sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  

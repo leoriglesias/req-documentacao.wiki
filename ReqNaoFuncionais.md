@@ -36,7 +36,7 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 <sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
 
 ## Legal
-<sub> _Defina aqui todas as restrições legais, garantias, declarações de propriedades e patentes, marcas registradas, logos ou questões de adequações que o software deve possuir._ </sub>  
+<sub> _As informações gerenciadas pelo Garag3m são geradas pelo aplicativo Garag3m. É necessário ser usuário registrado (com login e senha válidos) no aplicativo Garag3m para ter acesso às funcionalidades do Garag3m._ </sub>  
 
 ## Padrões
 <sub> _Defina aqui os padrões e referências  aplicáveis ao sistema em desenvolvimento. Por exemplo, defina aqui as restrições legais (legislação trabalhista, por exemplo), regulatórias, padrões da indústria para usabilidade, interoperabilidade, internacionalização, operacionalização, instruções normativas, etc._ </sub>  

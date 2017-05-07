@@ -18,13 +18,18 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 <sub> _Moderno:	feito para pcs, tablets e celulares, com interface visual rica, limpa e padrão.	 Qualquer usuário possa se	 adaptar em instantes. Possuir extrema “mobilidade” para ser usado numa combinação de smartphones com mini impressoras portáteis._ </sub>  
 
 ## Padrão de Navegação e Leiaute
-<sub> _Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
+<sub> _ A tela inicial possuirá 3 áreas principais para serem acessadas durante a operação “Entrada”, “Pátio” e “Histórico”.
+- Entrada: para	registro das entradas de veículos.
+- Pátio: terá lista todos os veículos que se encontram no pátio, sendo a partir dessa lista que	o atendente acionará a	função de saída.
+- Histórico: apresentará a lista de todos os veículos que entraram e saíram do estacionamento.
+Defina aqui como as grandes áreas do sistema devem se relacionar e se agrupar._ </sub>  
 
 ## Consistência das Interfaces com Usuário
 <sub> _Defina aqui como habilitar os usuários a predizer o que irá acontecer através da definição de controle de navegação, tamanhos e formatos das telas, locais para entrada e apresentação de dados, etc._ </sub>  
 
 ## Interfaces com Sistemas Externos
-<sub> _Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
+<sub> _ 
+Defina aqui se existem sistemas externos no qual o sistema em desenvolvimento deve se comunicar. Inclua as restrições entre estes sistemas como o formato em que os dados serão transportados de um para outro, a definição do protocolo de comunicação, etc. Defina aqui a interface que cada sistema irá fornecer (formato de dados)._ </sub>  
 
 ## Interfaces de Hardware
 <sub> _Defina aqui se existe alguma interface de hardware necessária para o sistema, incluindo a estrutura lógica local, endereços físicos, comportamento esperado, etc._ </sub>  
@@ -33,7 +38,8 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 <sub> _Descreva aqui qualquer interface de comunicação com outros sistemas como LAN (Local Area Network), dispositivos de serviços remotos, etc._ </sub>  
 
 ## Licenciamento
-<sub> _Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
+<sub> _Licença de autofinanciamento, quem pagará pelo desenvolvimento é o cliente, já que neste modelo a solução é customizada para atender o interesse do cliente assim se tornando dono do software e, no futuro, pode vendê-lo para outras empresas.
+Defina aqui as condições de licenciamento e distribuição do sistema ou outras restrições que o software deva exibir._ </sub>  
 
 ## Legal
 <sub> _As informações gerenciadas pelo Garag3m são geradas pelo aplicativo Garag3m. É necessário ser usuário registrado (com login e senha válidos) no aplicativo Garag3m para ter acesso às funcionalidades do Garag3m._ </sub>  

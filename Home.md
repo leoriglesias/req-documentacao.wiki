@@ -9,4 +9,4 @@ Welcome to the req-documentacao wiki!
 
 ### Especificação de Casos de Uso  
  - [CdU001 - Cadastro de Cliente](./CdU001–EspecificacaoDoCasoDeUso)
- - [CdU002 - Especificação Do Caso De Uso](./CdU002–EspecificacaoDoCasoDeUso)
+ - [CdU002 - Cadastro de Veículo](./CdU002–EspecificacaoDoCasoDeUso)

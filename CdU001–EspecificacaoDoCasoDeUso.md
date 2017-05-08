@@ -1,38 +1,45 @@
 # CdU001 - Especificação do Caso de Uso
 
-**Resumo**: resumo do caso de uso.  
+**Resumo**: Cadastro de cliente.  
 **Tipo**: Concreto / Abstrato  
 **Atores**:  
- - *Primário*: Definir o ator primário  
- - *Secundário*: Definir o(s) ator(es) secundário(s), se houver  
+ - *Primário*: Cliente  
+ - *Secundário*: Atendente  
 
-## Fluxo Principal de Eventos:
-P1. O ator solicita alguma coisa.  
-P2. O sistema apresenta as opções de consulta e alteração. ([IV001](./prototipos#iv001), [RNG001](./regras_mensagens#rng001), [MSG001](./regras_mensagens#msg001) )   
-P3. O ator escolhe a opção de consulta. ([A1](#a1))   
-P4. ...
+## Fluxo Principal de Eventos: Cadastro de Cliente
+P1. Cliente solicita vaga para estacionar.  
+P2. Atendente solicita documento de identificação.
+P3. Atendente informa dados no sistema.
+P4. Atendente cadastra veiculo.
+P5. Cliente escolhe vaga para estacionar.
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1 Título do Fluxo  
-A1.1. Passo do fluxo alternativo.  
-A1.2. Passo do fluxo alternativo.  
-A1.3. Passo do fluxo alternativo.  
+### A1 Cliente já possui cadastro  
+A1.1. Cliente solicita vaga para estacionar.  
+A1.2. Atendente solicita documento de identificação. 
+A1.3. Atendente informa dados no sistema.
+A1.4. Cliente já tem cadastro.
+A1.5. Atendente cadastra veículo.
+A1.6. Cliente escolhe vaga para estacionar.  
 
 <a name="a2"/>
 
-### A2. Título do fluxo.
-A2.1. Passo do fluxo alternativo.  
-A2.2. Passo do fluxo alternativo.  
-A2.3. Passo do fluxo alternativo.  
+### A2. Veículo já cadastrado
+A2.1. Cliente solicita vaga para estacionar.  
+A2.2. Atendente solicita documento de identificação.  
+A2.3. Atendente informa dados no sistema.
+A2.4. Ao informar veículo, atendente verifica que o mesmo já está cadastrado.   
 
 ## Fluxos de Exceção:  
 
 <a name="e1"/>
 
-### E1. Título do fluxo.  
-E1.1. Passo do fluxo.  
-E1.2. Passo do fluxo.  
-E1.3. Passo do fluxo.  
+### E1. Vagas esgotadas  
+E1.1. Cliente solicita vaga para estacionar.  
+E1.2. Atendente solicita documento de identificação.
+E1.3. Atendente informa dados no sistema.
+E1.4. Atendente cadastra veículo.
+E1.5. Sistema diz que não há vagas disponíveis.

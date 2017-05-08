@@ -12,7 +12,7 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 <sub> _Defina aqui como o produto ou sistema se comportará em situações de estresse ou adversas. Defina os níveis de aceitação e como eles serão medidos e avaliados. Tópicos sugeridos são disponibilidade,  frequência de falhas e recuperação._ </sub>  
 
 ## Suportabilidade
-<sub> _O sistema será desenvolvido em php. Assim será possível usá-lo a partir de qualquer navegador, não importando o sistema operacional._ </sub>  
+<sub> _O sistema será desenvolvido em php. Assim será possível usá-lo a partir de qualquer navegador, não importando o sistema operacional. Sistema de reserva de vaga/cadastro antecipado disponível para uso de clientes apenas via internet. _ </sub>  
 
 ## Interfaces com Usuário
 <sub> _Moderno:	feito para pcs, tablets e celulares, com interface visual rica, limpa e padrão.	 Qualquer usuário possa se	 adaptar em instantes. Possuir extrema “mobilidade” para ser usado numa combinação de smartphones com mini impressoras portáteis._ </sub>  

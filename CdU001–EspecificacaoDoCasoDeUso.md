@@ -19,7 +19,7 @@ P5. Cliente escolhe vaga para estacionar.
 
 ### A1 Cliente já possui cadastro  
 A1.1. Cliente solicita vaga para estacionar.  
-A1.2. Atendente solicita documento de identificação. 
+A1.2. Atendente solicita documento de identificação.  
 A1.3. Atendente informa dados no sistema.  
 A1.4. Cliente já tem cadastro.  
 A1.5. Atendente cadastra veículo.  

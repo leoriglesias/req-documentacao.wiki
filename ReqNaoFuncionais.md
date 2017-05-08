@@ -17,7 +17,7 @@ as alterações de data e hora. Controle por senha de operações sensíveis_ </
 ## Interfaces com Usuário
 <sub> _Moderno:	feito para pcs, tablets e celulares, com interface visual rica, limpa e padrão.	 Qualquer usuário possa se	 adaptar em instantes. Possuir extrema “mobilidade” para ser usado numa combinação de smartphones com mini impressoras portáteis._ </sub>  
 
-## Padrão de Navegação e Leiaute
+## Padrão de Navegação e Layout
 <sub> _ A tela inicial possuirá 3 áreas principais para serem acessadas durante a operação “Entrada”, “Pátio” e “Histórico”.
 - Entrada: para	registro das entradas de veículos.
 - Pátio: terá lista todos os veículos que se encontram no pátio, sendo a partir dessa lista que	o atendente acionará a	função de saída.

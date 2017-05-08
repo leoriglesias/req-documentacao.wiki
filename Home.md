@@ -8,5 +8,5 @@ Welcome to the req-documentacao wiki!
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Especificação Do Caso De Uso](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU001 - Cadastro de Cliente](./CdU001–EspecificacaoDoCasoDeUso)
  - [CdU002 - Especificação Do Caso De Uso](./CdU002–EspecificacaoDoCasoDeUso)

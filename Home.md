@@ -12,4 +12,4 @@ Welcome to the req-documentacao wiki!
  - [CdU002 - Cadastro de Veículo](./CdU002–EspecificacaoDoCasoDeUso)
 
 ### Documentação do Sistema (Trabalho 2)
-- [Diagramas](req-documentacao/arquivos/Diagramas/)
+- [Diagramas](./Diagramas)

@@ -10,3 +10,6 @@ Welcome to the req-documentacao wiki!
 ### Especificação de Casos de Uso  
  - [CdU001 - Cadastro de Cliente](./CdU001–EspecificacaoDoCasoDeUso)
  - [CdU002 - Cadastro de Veículo](./CdU002–EspecificacaoDoCasoDeUso)
+
+### Documentação do Sistema (Trabalho 2)
+- [Diagramas](./Diagramas)

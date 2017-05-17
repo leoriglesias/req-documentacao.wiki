@@ -12,7 +12,7 @@ Welcome to the req-documentacao wiki!
  - [CdU002 - Cadastro de Veículo](./CdU002–EspecificacaoDoCasoDeUso)
 
 ### Documentação do Sistema (Trabalho 2)
-- [Diagrama de Caso de Uso](./diagrama)
+- [Diagrama de Caso de Uso](./Diagramas)
 - [Especificações de Casos de Uso](./especificacoes)
 - [Regras de Negócio e Mensagens para cada Caso de Uso](./regrasMensagens)
 - [Imagens dos Protótipos de Tela](./protiposImagens)

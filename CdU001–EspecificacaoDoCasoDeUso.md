@@ -10,8 +10,9 @@
 ## Fluxo Principal de Eventos: 
 ## Controle de Vagas
 P1. Cliente solicita vaga para estacionar. (UC - Solicitar vaga)   
-P2. Atendente informa placa do veiculo no sistema. (<a href="./prototipos#cdu002---cadastro-do-ve%C3%ADculo">UC - Cadastrar veiculo</a>)   
-P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)     
+P2. Atendente informa placa do veiculo no sistema. (<a href="./prototipos#cdu002---cadastro-do-ve%C3%ADculo">UC - Cadastrar veiculo</a>, <a href="./prototipos#cdu002---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo">UC - Confirmar Cadastro Veículo</a>)   
+P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (<a href="./prototipos#cdu002---cadastro-do-cliente">UC - Cadastrar Cliente</a>, <a href="./prototipos#cdu002---confirma%C3%A7%C3%A3o-do-cadastro-do-cliente">UC -
+ Confirmar Cadastro Cliente</a>)     
 P4. O sistema apresenta as opções de vagas disponíveis. (A1 - Listar Vagas disponíveis)    
 P5. Sistema apresenta uma mensagem de erro caso não haja vagas disponíveis. (E1 - Vagas esgotadas)   
 P6. Cliente escolhe vaga. (UC - {Abstract} Manter histórico)   

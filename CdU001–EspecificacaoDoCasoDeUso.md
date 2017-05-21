@@ -15,12 +15,19 @@ P2. Atendente informar placa do veiculo no sistema. (uc - Cadastrar veiculo)
 P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)
 
 P4. O sistema apresenta as opções de vagas. (UC - Listar Vagas)
+
 p5. Cliente escolhe vaga.
+
 P6. Sistema gera ticket de controle de pagamento. (UC - Emitir ticket)
+
 P7. Sistema mantem histórico de vaga. 
+
 P8. Cliente escolhe vaga para estacionar. (UC - {Abstract} Manter historico)
+
 P9. Apos retornar ao estacionamento, cliente efetua o pagamento.
+
 P10. Sistema desocupa a vaga.
+
 
 
 ## Fluxos Alternativos:  

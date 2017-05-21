@@ -36,8 +36,8 @@ A2.4  Sistema atualiza as informações do veículo.
 
 <a name="a3"/>
 
-### A3. Vincular dois ou mais clientes a um veículo
-A3.1. Cliente solicita vincular o veículo cadastrado a outra(s) pessoa(s).  
+### A3. Vincular dois clientes a um veículo
+A3.1. Cliente solicita vincular o veículo cadastrado a outra pessoa.  
 A3.2. Atendente solicita o documento do veículo.  
 A3.3. Atendente solicita os dados do cliente que deseja vincular ao veículo.  
 A2.4. Atendente atualiza as informações do veículo cadastrado.

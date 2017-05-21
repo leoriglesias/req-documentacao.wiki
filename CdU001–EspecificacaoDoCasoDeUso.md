@@ -1,10 +1,10 @@
 # CdU001 - Especificação do Caso de Uso
 
 **Resumo**: Controle de Vagas.  
-**Tipo**: Concreto / Abstrato  
+**Tipo**: Concreto  
 **Atores**:  
- - *Primário*: Atendente  
- - *Secundário*:   
+ - *Primário*: Cliente  
+ - *Secundário*: Atendente  
 
 ## Fluxo Principal de Eventos: 
 ## Controle de Vagas

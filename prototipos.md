@@ -3,8 +3,17 @@
 ## CdU001 - Controle de Vagas
 ![Interface Visual 1](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/TelaInicial.PNG " Tela inicial - Interface Visual 1")
 
-## CdU002 - Cadastro
-![Cadastro do Veículo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Tela inicial - Interface Visual 1")
+## CdU002 - Cadastro do Veículo
+![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
+
+## CdU002 - Confirmação do Cadastro do Veículo
+![Confirmacao Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoVeiculo.png " Confirmação dos dados do veículo")
+
+## CdU002 - Cadastro do Cliente
+![Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroCliente.png " Formulário para cadastro do cliente")
+
+## CdU002 - Confirmação do Cadastro do Cliente
+![Confirmacao Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoCliente.png " Confirmação dos dados do cliente")
 
 
 

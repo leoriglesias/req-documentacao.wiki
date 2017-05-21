@@ -11,11 +11,14 @@
 P1. Cliente solicita vaga para estacionar. (UC - Solicitar vaga)   
 P2. Atendente informa placa do veiculo no sistema. (UC - Cadastrar veiculo)   
 P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)     
-P4. O sistema apresenta as opções de vagas. (A1 - Listar Vagas disponíveis)     
-P5. Cliente escolhe vaga. (UC - {Abstract} Manter histórico)   
-P6. Sistema gera ticket de controle de pagamento. (A2 - Controle do valor por hora da vaga)    
-P7. Após retornar ao estacionamento, cliente efetua o pagamento.   
-P8. Sistema desocupa a vaga.  
+P4. O sistema apresenta as opções de vagas disponíveis. (A1 - Listar Vagas disponíveis)    
+P5. Sistema apresenta uma mensagem de erro caso não haja vagas disponíveis. (E1 - Vagas esgotadas)   
+P6. Cliente escolhe vaga. (UC - {Abstract} Manter histórico)   
+P7. Sistema gera ticket de controle de pagamento. (UC - Emitir ticket)   
+P8. Sistema altera o valor da vaga de acordo com o tempo de ocupação. (A2 - Controle do valor por hora da vaga)   
+P9. Caso o veículo passe do limite de tempo na vaga, o cliente recebe uma multa. (E2 - Veículo ultrapassou o horário máximo permitido para vaga)  
+P10. Após retornar ao estacionamento, cliente efetua o pagamento.   
+P11. Sistema desocupa a vaga.  
 
 
 

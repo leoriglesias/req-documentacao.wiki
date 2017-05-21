@@ -7,5 +7,5 @@
  - [Requisitos Não Funcionais](./ReqNaoFuncionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Cadastro de Cliente](./CdU001–EspecificacaoDoCasoDeUso)
+ - [CdU001 - Controle de Vagas](./CdU001–EspecificacaoDoCasoDeUso)
  - [CdU002 - Cadastro de Veículo](./CdU002–EspecificacaoDoCasoDeUso)

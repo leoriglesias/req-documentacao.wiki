@@ -3,5 +3,5 @@
 
 * [Cadastro de Veículos](../blob/master/arquivos/RegrasMensagensCadastro.md)
 
-* [Controle de Veículos](../blob/master/arquivos/RegrasMensagensControle.md)
+* [Controle de Vagas](../blob/master/arquivos/RegrasMensagensControle.md)
 

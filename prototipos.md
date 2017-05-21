@@ -25,8 +25,13 @@
 ## CdU002 - Cadastro do Cliente
 ![Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroCliente.png " Formulário para cadastro do cliente")
 
+## CdU002 - Confirmação do Cadastro do Veículo
+![Confirmacao Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoVeiculo.png " Confirmação dos dados do Veículo")
+
 ## CdU002 - Confirmação do Cadastro do Cliente
 ![Confirmacao Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoCliente.png " Confirmação dos dados do cliente")
+
+
 
 
 

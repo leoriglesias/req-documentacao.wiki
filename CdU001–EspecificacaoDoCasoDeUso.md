@@ -9,12 +9,12 @@
 ## Fluxo Principal de Eventos: 
 ## Controle de Vagas
 P1. Cliente solicita vaga para estacionar. (UC - Solicitar vaga)   
-P2. Atendente informa placa do veiculo no sistema. (uc - Cadastrar veiculo)   
+P2. Atendente informa placa do veiculo no sistema. (UC - Cadastrar veiculo)   
 P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)     
-P4. O sistema apresenta as opções de vagas. (UC - Listar Vagas)     
-P5. Cliente escolhe vaga. (UC - {Abstract} Manter historico)   
-P6. Sistema gera ticket de controle de pagamento. (UC - Emitir ticket)    
-P7. Apos retornar ao estacionamento, cliente efetua o pagamento.   
+P4. O sistema apresenta as opções de vagas. (A1 - Listar Vagas disponíveis)     
+P5. Cliente escolhe vaga. (UC - {Abstract} Manter histórico)   
+P6. Sistema gera ticket de controle de pagamento. (A2 - Controle do valor por hora da vaga)    
+P7. Após retornar ao estacionamento, cliente efetua o pagamento.   
 P8. Sistema desocupa a vaga.  
 
 
@@ -36,7 +36,7 @@ A1.6. Sistema atualiza as cores dos sensores de acordo com a quantidade de vagas
 ### A2. Controle do valor por hora da vaga    
 A2.1. Sistema informa vagas disponíveis.   
 A2.2. Cliente escolhe a vaga que deseja estacionar.   
-A2.3. Sistema gera o ticket com o código para controle da vaga, valor inicial e a hora máxima de ocupação.   
+A2.3. Sistema gera o ticket com o código para controle da vaga, o valor inicial e a hora máxima de ocupação.   
 A2.4. Sistema controla o tempo de ocupação da vaga e, a cada 30 minutos, acrescenta juros de 5% ao valor da vaga. 
 
 <a name="a3"/>

@@ -15,6 +15,8 @@
 ## CdU002 - Confirmação do Cadastro do Cliente
 ![Confirmacao Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoCliente.png " Confirmação dos dados do cliente")
 
+## CdU001 - Confirmação do Cadastro do Cliente
+![Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/vagas.png " Vagas disponíveis no estacionamento")
 
 
 

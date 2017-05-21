@@ -7,7 +7,7 @@
  - *Secundário*: Cliente  
 
 ## Fluxo Principal de Eventos:
-P1. Cliente solicita vaga para estacionar. 
+P1. Cliente solicita vaga para estacionar.   
 P2. Atendente solicita documento do veículo.  
 P3. Atendente informa os dados ao sistema.  
 P4. Atendente cadastra veículo.  

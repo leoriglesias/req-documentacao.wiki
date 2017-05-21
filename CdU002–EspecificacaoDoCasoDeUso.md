@@ -3,23 +3,29 @@
 **Resumo**: Cadastro de Veículo.  
 **Tipo**: Concreto   
 **Atores**:  
- - *Primário*: Atendente  
- - *Secundário*: Cliente  
+ - *Primário*: Cliente  
+ - *Secundário*: Atendente  
 
 ## Fluxo Principal de Eventos:
-P1. Cliente solicita vaga para estacionar.   
-P2. Atendente solicita documento do veículo.  
-P3. Atendente informa os dados ao sistema.  
-P4. Atendente cadastra veículo.  
-P5. Atendente cadastra cliente.  
-P6. Cliente escolhe uma vaga disponível.
-
+P1. Cliente solicita vaga para estacionar. (UC - Solicitar Vagas)     
+P2. Atendente informa os dados do veículo no sistema. (UC - Cadastrar Veículo)   
+P3. Caso o haja alguma irregularidade nos dados passados pelo cliente o sistema apresenta uma mensagem de erro. (E1 - Erro ao cadastrar veículo)    
+P4. Atendente informa os dados do cliente, caso não tenha cadastro, no sistema. (UC - Cadastrar Cliente)   
+P5. Sistema apresenta opções de consulta de dados, alteração de documentos, remoção de veículo e vincular outro cliente ao veículo. (UC - Login)   
+P6. Cliente escolhe consultar os dados do veículo. (A1 - Consulta de dados do veículo)   
+P7. Sistema informa os dados registrados pelo cliente.    
+P8. Cliente escolhe alterar os dados da documentação. (A2 - Alterar dados do veículo)  
+P9. Sistema atualiza as informações alteradas pelo cliente.  
+P10.Cliente escolhe vincular seu veículo a outro cliente. (A3 - Vincular dois clientes a um veículo)  
+P11.Sistema vincula os dados do veículo a outro cliente.  
+P12.Cliente deseja remover um veículo cadastrado. (E1 - Remoção de veículo cadastrado)    
+P13.Sistema apaga o registro do veículo que o cliente deseja remover.
 
 ## Fluxos Alternativos:  
 
 <a name="a1"/>    
 
-### A1 Veículo já cadastrado   
+### A1 Consulta de dados do veículo     
 A1.1. Cliente solicita vaga para estacionar.   
 A1.2. Atendente solicita o documento do veículo.  
 A1.3. Atendente informa os dados ao sistema.  

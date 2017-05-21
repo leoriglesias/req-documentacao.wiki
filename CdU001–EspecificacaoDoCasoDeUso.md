@@ -1,6 +1,6 @@
 # CdU001 - Especificação do Caso de Uso
 
-**Resumo**: Controlar de Vagas 
+**Resumo**: Controlar de Vagas   
 **Tipo**: Concreto/Abstrato  
 **Atores**:  
  - *Primário*: Cliente / Dono
@@ -12,9 +12,9 @@ P1. Cliente solicita vaga para estacionar. (UC - Solicitar vaga)
 
 P2. Atendente informa placa do veiculo no sistema. (uc - Cadastrar veiculo)
 
-P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)
+P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (UC - Cadastrar Cliente)  
 
-P4. O sistema apresenta as opções de vagas. (UC - Listar Vagas)
+P4. O sistema apresenta as opções de vagas. (UC - Listar Vagas)  
 
 P5. Cliente escolhe vaga. (UC - {Abstract} Manter historico)
 
@@ -31,12 +31,12 @@ P8. Sistema desocupa a vaga.
 <a name="a1"/>    
 
 ### A1. Listar vagas disponíveis
-A1.1. Cliente solicita vaga para estacionar.  
-A1.2. Atendente informa os dados ao sistema.  
-A1.3. Sistema verifica, através dos sensores, se existe vagas ocupadas.
-A1.4. Sistema informa o número de vagas disponíveis.   
-A1.5. Cliente escolha a vaga que deseja estacionar.  
-A1.6. Sistema atualiza as cores dos sensores de acordo com a quantidade de vagas disponíveis.
+A1.1. Cliente solicita vaga para estacionar.    
+A1.2. Atendente informa os dados ao sistema.    
+A1.3. Sistema verifica, através dos sensores, se existe vagas ocupadas.  
+A1.4. Sistema informa o número de vagas disponíveis.     
+A1.5. Cliente escolha a vaga que deseja estacionar.    
+A1.6. Sistema atualiza as cores dos sensores de acordo com a quantidade de vagas disponíveis.  
 
 <a name="a2"/>
 

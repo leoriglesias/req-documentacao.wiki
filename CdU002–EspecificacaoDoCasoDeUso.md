@@ -20,7 +20,7 @@ P6. Cliente escolhe uma vaga disponível.
 <a name="a1"/>    
 
 ### A1 Veículo já cadastrado   
-A1.1. Cliente solicita vaga para estacionar.
+A1.1. Cliente solicita vaga para estacionar.   
 A1.2. Atendente solicita o documento do veículo.  
 A1.3. Atendente informa os dados ao sistema.  
 A1.4. Sistema informa que o veículo possuí cadastro.  

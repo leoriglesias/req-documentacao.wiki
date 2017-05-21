@@ -19,6 +19,9 @@
 ## CdU001 - Multa gerada
 ![Multa gerada](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/multa.png " Selecionando na lista o veículo a ser retirado")
 
+## CdU001 - Veículo removido
+![Veículo removido](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/veiculoRemovido.png " Veículo ID 01 removido")
+
 ## CdU002 - Cadastro do Veículo
 ![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
 

@@ -58,8 +58,8 @@ A3.4. Sistema gera um relatório com o fluxo de vagas do período de tempo solic
 
 ### E1. Vagas esgotadas
 E1.1. Cliente solicita vaga para estacionar.  
-E1.2. Atendente solicita documentação do veículo.  
-E1.3. Atendente informa os dados ao sistema.  
+E1.2. Atendente informa os dados ao sistema.  
+E1.3. Sistema verifica o número de vagas ocupadas.  
 E1.4. Sistema envia uma mensagem de erro, informando que não há vagas disponíveis.
 
 ### E2. Veículo ultrapassou o horário máximo permitido para vaga

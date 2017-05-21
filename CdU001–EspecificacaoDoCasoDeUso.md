@@ -3,8 +3,9 @@
 **Resumo**: Controlar de Vagas   
 **Tipo**: Concreto/Abstrato  
 **Atores**:  
- - *Primário*: Cliente / Dono
- - *Secundário*: Atendente  
+ - *Primário*: Atendente
+ - *Secundário*: Cliente
+  
 
 ## Fluxo Principal de Eventos: 
 ## Controle de Vagas

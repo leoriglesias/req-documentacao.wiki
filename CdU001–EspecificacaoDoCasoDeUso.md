@@ -14,11 +14,11 @@ P2. Atendente informa placa do veiculo no sistema. (<a href="./prototipos#cdu002
 P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (<a href="./prototipos#cdu002---cadastro-do-cliente">UC - Cadastrar Cliente</a>, <a href="./prototipos#cdu002---confirma%C3%A7%C3%A3o-do-cadastro-do-cliente">UC -
  Confirmar Cadastro Cliente</a>)     
 P4. O sistema apresenta as opções de vagas disponíveis. (<a href="#a1-listar-vagas-dispon%C3%ADveis">A1 - Listar Vagas disponíveis</a>)    
-P5. Sistema apresenta uma mensagem de erro caso não haja vagas disponíveis. (E1 - Vagas esgotadas)   
+P5. Sistema apresenta uma mensagem de erro caso não haja vagas disponíveis. (<a href="#e1-vagas-esgotadas">E1 - Vagas esgotadas</a>)   
 P6. Cliente escolhe vaga. (UC - {Abstract} Manter histórico)   
 P7. Sistema gera ticket de controle de pagamento. (UC - Emitir ticket)   
-P8. Sistema altera o valor da vaga de acordo com o tempo de ocupação. (A2 - Controle do valor por hora da vaga)   
-P9. Caso o veículo passe do limite de tempo na vaga, o cliente recebe uma multa. (E2 - Veículo ultrapassou o horário máximo permitido para vaga)  
+P8. Sistema altera o valor da vaga de acordo com o tempo de ocupação. (<a href="#a2-controle-do-valor-por-hora-da-vaga">A2 - Controle do valor por hora da vaga</a>)   
+P9. Caso o veículo passe do limite de tempo na vaga, o cliente recebe uma multa. (<a href="#e2-ve%C3%ADculo-ultrapassou-o-hor%C3%A1rio-m%C3%A1ximo-permitido-para-vaga">E2 - Veículo ultrapassou o horário máximo permitido para vaga</a>)  
 P10. Após retornar ao estacionamento, cliente efetua o pagamento.   
 P11. Sistema desocupa a vaga.  
 

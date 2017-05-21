@@ -6,6 +6,9 @@
 ## CdU001 - Vagas Disponíveis no Estacionamento
 ![Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/vagas.png " Vagas disponíveis no estacionamento")
 
+## CdU001 - Erro sem vagas disponíveis
+![Erro sem vagas disponíveis](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/erroSemVagas.png " Erro ao tentar alocar uma vaga")
+
 ## CdU002 - Cadastro do Veículo
 ![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
 

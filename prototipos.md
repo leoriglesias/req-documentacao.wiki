@@ -34,6 +34,12 @@
 ## CdU002 - Confirmação do Cadastro do Cliente
 ![Confirmacao Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoCliente.png " Confirmação dos dados do cliente")
 
+## CdU002 - Tela de login
+![Tela de login](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/login.png " Tela de login do sistema")
+
+## CdU002 - Menu inicial
+![Menu inicial](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/opcoes.png " Menu inicial apresentado ao funcionário do estacionamento")
+
 
 
 

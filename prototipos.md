@@ -9,6 +9,9 @@
 ## CdU001 - Erro sem vagas disponíveis
 ![Erro sem vagas disponíveis](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/erroSemVagas.png " Erro ao tentar alocar uma vaga")
 
+## CdU001 - Cliente Seleciona Vaga
+![Cliente Seleciona Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/selecionarVaga.png " Cliente selecionou a vaga B-2")
+
 ## CdU002 - Cadastro do Veículo
 ![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
 

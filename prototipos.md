@@ -3,6 +3,9 @@
 ## CdU001 - Controle de Vagas
 ![Interface Visual 1](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/TelaInicial.PNG " Tela inicial - Interface Visual 1")
 
+## CdU001 - Vagas Disponíveis no Estacionamento
+![Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/vagas.png " Vagas disponíveis no estacionamento")
+
 ## CdU002 - Cadastro do Veículo
 ![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
 
@@ -14,9 +17,6 @@
 
 ## CdU002 - Confirmação do Cadastro do Cliente
 ![Confirmacao Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/confirmacaoCliente.png " Confirmação dos dados do cliente")
-
-## CdU001 - Confirmação do Cadastro do Cliente
-![Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/vagas.png " Vagas disponíveis no estacionamento")
 
 
 

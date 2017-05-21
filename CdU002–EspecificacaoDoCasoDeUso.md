@@ -7,7 +7,7 @@
  - *Secundário*: Atendente  
 
 ## Fluxo Principal de Eventos:
-P1. Cliente solicita vaga para estacionar. (UC - Solicitar Vagas)     
+P1. Cliente solicita vaga para estacionar. (o cliente solicita vaga direto com o funcionário do estacionamento)     
 P2. Atendente informa os dados do veículo no sistema. (<a href="#cdu002---cadastro-do-ve%C3%ADculo">UC - Cadastrar Veículo</a>, <a href="#cdu002---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo">UC - Confirmar Cadastro Veículo</a>)   
 P3. Caso o haja alguma irregularidade nos dados passados pelo cliente o sistema apresenta uma mensagem de erro. (<a href="#e1-erro-ao-cadastrar-ve%C3%ADculo">E1 - Erro ao cadastrar veículo</a>)    
 P4. Atendente informa os dados do cliente, caso não tenha cadastro, no sistema. (<a href="#cdu002---cadastro-do-cliente">UC - Cadastrar Cliente</a>, <a href="#cdu002---confirma%C3%A7%C3%A3o-do-cadastro-do-cliente">UC - Confirmar Cadastro Cliente</a>)   

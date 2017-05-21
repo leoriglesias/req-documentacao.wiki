@@ -1,8 +1,5 @@
 # Protótipos - Programa utilizado: http://pencil.evolus.vn/
 
-## CdU001 - Controle de Vagas
-![Interface Visual 1](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/TelaInicial.PNG " Tela inicial - Interface Visual 1")
-
 ## CdU001 - Vagas Disponíveis no Estacionamento
 ![Vagas](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/vagas.png " Vagas disponíveis no estacionamento")
 
@@ -23,9 +20,6 @@
 
 ## CdU002 - Cadastro do Veículo
 ![Cadastro do Veiculo](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroVeiculo.png " Formulário para cadastro do veículo")
-
-## CdU002 - Multa gerada
-![Multa gerada](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/multa.png " Multa por ultrapassar 24 horas")
 
 ## CdU002 - Cadastro do Cliente
 ![Cadastro do Cliente](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/cadastroCliente.png " Formulário para cadastro do cliente")

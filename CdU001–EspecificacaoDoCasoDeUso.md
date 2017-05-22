@@ -19,8 +19,9 @@ P6. Cliente escolhe vaga. ([UC - Vagas Disponíveis](./prototipos#cdu008---vagas
 P7. Sistema gera ticket de controle de pagamento. ([UC - Emitir ticket](./prototipos#cdu0011---imprimindo-ticket))   
 P8. Sistema altera o valor da vaga de acordo com o tempo de ocupação. ([A2 - Controle do valor por hora da vaga](#a2-controle-do-valor-por-hora-da-vaga))   
 P9. Caso o veículo passe do limite de tempo na vaga, o cliente recebe uma multa. ([E2 - Veículo ultrapassou o horário máximo permitido para vaga](#e2-ve%C3%ADculo-ultrapassou-o-hor%C3%A1rio-m%C3%A1ximo-permitido-para-vaga))  
-P10. Após retornar ao estacionamento, cliente efetua o pagamento.   
-P11. Sistema libera a vaga.  
+P10. Após retornar ao estacionamento, cliente efetua o pagamento. (o cliente realiza o pagamanento direto com o funcionário do estacionamento)   
+P11. Sistema libera a vaga.([E2 - Sistema libera a vaga](#liberaVaga))  
+
 
 
 

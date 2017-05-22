@@ -10,7 +10,7 @@
 ## Fluxo Principal de Eventos: 
 ## Controle de Vagas
 P1. Cliente solicita vaga para estacionar. (o cliente solicita vaga direto com o funcionário do estacionamento)   
-P2. Atendente informa placa do veiculo no sistema. (<a href="./prototipos#cdu004---cadastro-do-ve%C3%ADculo">UC - Cadastrar veiculo</a>, <a href="./prototipos#cdu005---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo">UC - Confirmar Cadastro Veículo</a>)   
+P2. Atendente informa placa do veiculo no sistema. (<a href="https://github.com/leoriglesias/req-documentacao/wiki/prototipos#cdu004---cadastro-do-ve%C3%ADculo">UC - Cadastrar veiculo</a>, <a href="./prototipos#cdu005---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo">UC - Confirmar Cadastro Veículo</a>)   
 P3. Atendente informa demais dados do cliente no sistema caso cliente seja novo. (<a href="./prototipos#cdu006---cadastro-do-cliente">UC - Cadastrar Cliente</a>, <a href="./prototipos#cdu007---confirma%C3%A7%C3%A3o-do-cadastro-do-cliente">UC -
  Confirmar Cadastro Cliente</a>)     
 P4. O sistema apresenta as opções de vagas disponíveis. (<a href="#a1-listar-vagas-dispon%C3%ADveis">A1 - Listar Vagas disponíveis</a>)    

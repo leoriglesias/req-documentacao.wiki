@@ -1,7 +1,8 @@
 # Especificações de Regras de Negócio e Mensagens do Sistema  
   
 ## 1. Regras de Negócio Cadastrar Veículo  
-  
+<sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
+
 - ### RNG01  
 É obrigatório que seja informada a placa.  
   
@@ -51,6 +52,7 @@ Após o cadastro o sistema deve verificar junto ao site do DENATRAN se os dados 
 ***  
 
 ## 2. Mensagens do Sistema Cadastrar Veículo  
+<sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 - ### MSG01:  
 Obrigatório informar a placa do veículo. (**Erro**)  

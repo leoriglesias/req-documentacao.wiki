@@ -8,7 +8,7 @@
 
 ## Fluxo Principal de Eventos:
 P1. Cliente solicita vaga para estacionar. (o cliente solicita vaga direto com o funcionário do estacionamento)     
-P2. Atendente informa os dados do veículo no sistema. (<a href="./prototipos#cdu004---cadastro-do-ve%C3%ADculo">UC - Cadastrar Veículo</a>, <a href="./prototipos#cdu005---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo">UC - Confirmar Cadastro Veículo</a>)   
+P2. Atendente informa os dados do veículo no sistema. ([UC - Cadastrar Veículo](./prototipos#cdu004---cadastro-do-ve%C3%ADculo), [UC - Confirmar Cadastro Veículo](./prototipos#cdu005---confirma%C3%A7%C3%A3o-do-cadastro-do-ve%C3%ADculo))   
 P3. Caso o haja alguma irregularidade nos dados passados pelo cliente o sistema apresenta uma mensagem de erro. (<a href="#e1-erro-ao-cadastrar-ve%C3%ADculo">E1 - Erro ao cadastrar veículo</a>)    
 P4. Atendente informa os dados do cliente, caso não tenha cadastro, no sistema. (<a href="./prototipos#cdu006---cadastro-do-cliente">UC - Cadastrar Cliente</a>, <a href="./prototipos#cdu007---confirma%C3%A7%C3%A3o-do-cadastro-do-cliente">UC - Confirmar Cadastro Cliente</a>)   
 P5. Sistema apresenta opções de consulta de dados, alteração de documentos, remoção de veículo e vincular outro cliente ao veículo. (<a href="./prototipos#cdu001---tela-de-login">UC - Login</a>, <a href="./prototipos#cdu002---menu-inicial">UC -

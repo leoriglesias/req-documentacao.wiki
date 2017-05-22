@@ -1,7 +1,7 @@
 ## Especificações de Regras de Negócio e Mensagens do Sistema
-* [Geral](./regrasMensagensSistema)
+* [Geral - Versão inicial](./regrasMensagensSistema)
 
-* [Cadastro de Veículos](../blob/master/arquivos/RegrasMensagensCadastro.md)
+* [Regras UC Cadastro de Veículos](../blob/master/arquivos/RegrasMensagensCadastro.md)
 
-* [Controle de Vagas](../blob/master/arquivos/RegrasMensagensControle.md)
+* [Regras UC Controle de Vagas](../blob/master/arquivos/RegrasMensagensControle.md)
 

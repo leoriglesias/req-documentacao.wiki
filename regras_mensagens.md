@@ -3,5 +3,5 @@
 
 * [Regras UC Cadastro de Veículos](../blob/master/arquivos/RegrasMensagensCadastro.md)
 
-* [Regras UC Controle de Vagas](../blob/master/arquivos/RegrasMensagensControle.md)
+* [Regras UC Controle de Vagas](../regrasmensagenscontrole)
 

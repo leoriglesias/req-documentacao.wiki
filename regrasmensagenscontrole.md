@@ -1,4 +1,4 @@
-# Especificações de Regras de Negócio e Mensagens do Sistema: RegrasMensagensControle.md
+# Especificações de Regras de Negócio e Mensagens do Sistema
 
 ## 1. Regras de Negócio Controle de Vagas
 <sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
@@ -94,3 +94,5 @@ Veículo guinchado! (**Alerta**)
 - ### MSG13:
 Veículo ultrapassou tempo limite! (**Notificação**)
 
+
+Arquivo original: : RegrasMensagensControle.md

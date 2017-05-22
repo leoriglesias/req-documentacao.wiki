@@ -47,7 +47,14 @@ O sistema deverá informar quando todas as vagas estiverem ocupadas.
 Realizar fechamento de caixa com histórico de vagas. 
 
 - ### RNG15
-Será gerada cobrança a partir de 15 min de permanecia no estacimento. 
+Será gerada cobrança a partir de 15 min de permanecia no estacionamento. 
+
+- ### RNG16
+ Somente serão aceitos pagamentos em dinheiro vivo e cartão.  
+
+- ### RNG17
+ Caso ocorram acidentes dentro do estabelecimento o motorista será responsabilizado pelo ocorrido.
+
 
 ***
 
@@ -96,3 +103,5 @@ Veículo ultrapassou tempo limite! (**Notificação**)
 
 
 
+Arquivo original: RegrasMensagensControle.md 
+(https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/RegrasMensagensControle.md)

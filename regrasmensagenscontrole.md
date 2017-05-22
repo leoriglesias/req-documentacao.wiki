@@ -1,6 +1,7 @@
 # Especificações de Regras de Negócio e Mensagens do Sistema 
 
 ## 1. Regras de Negócio Controle de Vagas
+<sub>_Regras de negócio são declarações que definem ou restringem algum aspecto do negócio e que podem ser implementadas por um sistema computacional. Elas são definidas através de uma declaração independente que especifica a execução de uma ou mais ações quando determinada condição é satisfeita. Regras de negócio restringem o comportamento do sistema e fazem parte de um ou mais casos de uso._</sub>  
 
 - ### RNG01
 Obrigatório informar a placa do veiculo.  
@@ -51,6 +52,7 @@ Será gerada cobrança a partir de 15 min de permanecia no estacimento.
 ***
 
 ## 2. Mensagens do Sistema Controle de Vagas 
+<sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
 
 - ### MSG01:
 Sinal Verde: vaga disponível. (**Notificação**)

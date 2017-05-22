@@ -20,7 +20,7 @@ P7. Sistema gera ticket de controle de pagamento. (<a href="./prototipos#cdu001-
 P8. Sistema altera o valor da vaga de acordo com o tempo de ocupação. (<a href="#a2-controle-do-valor-por-hora-da-vaga">A2 - Controle do valor por hora da vaga</a>)   
 P9. Caso o veículo passe do limite de tempo na vaga, o cliente recebe uma multa. (<a href="#e2-ve%C3%ADculo-ultrapassou-o-hor%C3%A1rio-m%C3%A1ximo-permitido-para-vaga">E2 - Veículo ultrapassou o horário máximo permitido para vaga</a>)  
 P10. Após retornar ao estacionamento, cliente efetua o pagamento.   
-P11. Sistema desocupa a vaga.  
+P11. Sistema libera a vaga.  
 
 
 

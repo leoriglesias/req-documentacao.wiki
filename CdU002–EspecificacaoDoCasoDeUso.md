@@ -1,6 +1,6 @@
 # CdU002 - Especificação do Caso de Uso
 
-**Resumo**: Cadastrar Veículo 
+**Resumo**: Cadastrar Veículo  
 **Tipo**: Concreto   
 **Atores**:  
  - *Primário*: Cliente  

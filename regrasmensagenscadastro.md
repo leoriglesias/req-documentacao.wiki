@@ -84,3 +84,5 @@ Número da placa inválido. Deve respeitar o padrão XXX-0000 (**Erro**)
   
 - ### MSG10:  
 Veículo removido com sucesso! (**Notificação**)  
+
+Arquivo original:RegrasMensagensCadastro.md ( https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/RegrasMensagensCadastro.md ).

@@ -1,7 +1,7 @@
 # Glossário  
 
 ## 1. Informações Gerais  
-<sub> _Este documento apresenta um grupo de conceitos e suas definições._ </sub>  
+<sub> Definições de palavras utilizadas no sistema de estacionamento: Garag3m </sub>  
 
 ## 2. Definições
 <sub> Atendente </sub>  
@@ -32,5 +32,5 @@ Bilhete que autoriza e controla a utilização do serviço, podendo ser eletrôn
 ### 6 Vaga 
 Espaço destinado ao veículo do cliente. 
 
-### 6 Veículo  
+### 7 Veículo  
 Qualquer meio de transporte para o qual o cliente solicita a vaga.

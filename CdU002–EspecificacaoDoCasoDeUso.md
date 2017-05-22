@@ -1,6 +1,6 @@
 # CdU002 - Especificação do Caso de Uso
 
-**Resumo**: Cadastro de Veículo.  
+**Resumo**: Cadastrar Veículo 
 **Tipo**: Concreto   
 **Atores**:  
  - *Primário*: Cliente  
@@ -17,10 +17,10 @@ P6. Cliente escolhe consultar os dados do veículo. (<a href="#a1-consulta-de-da
 P7. Sistema informa os dados registrados pelo cliente.    
 P8. Cliente escolhe alterar os dados da documentação. (<a href="#a2-alterar-dados-do-ve%C3%ADculo">A2 - Alterar dados do veículo</a>)  
 P9. Sistema atualiza as informações alteradas pelo cliente.  
-P10.Cliente escolhe vincular seu veículo a outro cliente. (<a href="#a3-vincular-dois-clientes-a-um-ve%C3%ADculo">A3 - Vincular dois clientes a um veículo</a>)  
-P11.Sistema vincula os dados do veículo a outro cliente.  
-P12.Cliente deseja remover um veículo cadastrado. (<a href="#e2-remo%C3%A7%C3%A3o-de-ve%C3%ADculo-cadastrado">E2 - Remoção de veículo cadastrado</a>)    
-P13.Sistema apaga o registro do veículo que o cliente deseja remover.
+P10. Cliente escolhe vincular seu veículo a outro cliente. (<a href="#a3-vincular-dois-clientes-a-um-ve%C3%ADculo">A3 - Vincular dois clientes a um veículo</a>)  
+P11. Sistema vincula os dados do veículo a outro cliente.  
+P12. Cliente deseja remover um veículo cadastrado. (<a href="#e2-remo%C3%A7%C3%A3o-de-ve%C3%ADculo-cadastrado">E2 - Remoção de veículo cadastrado</a>)    
+P13. Sistema apaga o registro do veículo que o cliente deseja remover.
 
 ## Fluxos Alternativos:  
 

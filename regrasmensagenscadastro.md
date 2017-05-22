@@ -29,7 +29,7 @@ Deve constar na ficha de cadastro qual funcionário do estabelecimento cadastrou
 Após o cadastro o sistema deve verificar junto ao site do DENATRAN se os dados informados são verdadeiros.  
   
 - ### RNG09  
-
+Se o cliente estiver com mais de 50 horas acumuladas das vezes que comprou a vaga ele ganha 1 hora de cortesia.
 
 - ### RNG10  
 

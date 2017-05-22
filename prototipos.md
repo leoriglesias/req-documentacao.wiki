@@ -40,6 +40,9 @@
 ## CdU0013 - Menu inicial
 ![Menu inicial](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/opcoes.png " Menu inicial apresentado ao funcionário do estacionamento")
 
+## CdU0014 - Tela Principal - Opção: Inserir Veículo
+![Menu inicial](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/opcoes.png " Tela Principal - Opção: Inserir Veículo")
+
 
 
 

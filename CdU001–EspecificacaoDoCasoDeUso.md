@@ -1,6 +1,6 @@
 # CdU001 - Especificação do Caso de Uso
 
-**Resumo**: Controlar de Vagas   
+**Resumo**: Controlar Vagas   
 **Tipo**: Concreto/Abstrato  
 **Atores**:  
  - *Primário*: Cliente  

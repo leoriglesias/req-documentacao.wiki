@@ -44,6 +44,8 @@
 ## CdU0014 - Veículo removido
 ![Veículo removido](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/veiculoRemovido.png " Veículo ID 01 removido")
 
+## CdU0015 - Meta diaria
+![Veículo removido](https://github.com/leoriglesias/req-documentacao/blob/master/arquivos/prototipos/metadi%C3%A1ria.png " Meta diaria")
 
 
 
